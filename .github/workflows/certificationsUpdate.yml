@@ -51,7 +51,7 @@ jobs:
           }
 
           const newItem = {
-            icon: ${{ github.event.inputs.icon }}', 
+            icon: '${{ github.event.inputs.icon }}', 
             issueDate: '${{ github.event.inputs.issueDate }}',
             name: '${{ github.event.inputs.name }}',
             provider: '${{ github.event.inputs.provider }}',
