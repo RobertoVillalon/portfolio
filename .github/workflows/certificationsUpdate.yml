@@ -10,7 +10,7 @@ on:
         description: "Proveedor"
         required: true
       icon:
-        description: "Icono (Formato Iconify (icon-[devicon-plain--kotlin))"
+        description: "Icono"
         required: true
       issueDate:
         description: "Fecha de emisión (Formato: 01 Enero 2000)"
