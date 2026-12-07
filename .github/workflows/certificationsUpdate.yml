@@ -9,11 +9,8 @@ on:
       provider:
         description: "Proveedor"
         required: true
-      iconName:
+      icon:
         description: "Icono (Formato Iconify (icon-[devicon-plain--kotlin))"
-        required: true
-      iconColor:
-        description: "Color del icono (Formato Tailwind (text-purple-600))"
         required: true
       issueDate:
         description: "Fecha de emisión (Formato: 01 Enero 2000)"
@@ -54,11 +51,10 @@ jobs:
           }
 
           const newItem = {
+            icon: ${{ github.event.inputs.icon }}', 
+            issueDate: '${{ github.event.inputs.issueDate }}',
             name: '${{ github.event.inputs.name }}',
             provider: '${{ github.event.inputs.provider }}',
-            icon: { name: '${{ github.event.inputs.iconName }}', 
-            color: '${{ github.event.inputs.iconColor }}' },
-            issueDate: '${{ github.event.inputs.issueDate }}',
           };
 
           const objectIndex = data.findIndex(certification => certification.name === newItem.name)
